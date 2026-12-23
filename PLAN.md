@@ -33,4 +33,4 @@
 - 其余固定步长用例将角色或车辆布置到目标附近，再执行终端站定八秒、真实准星命中十名目标、拾取、八次特技落地、落水爬岸、喷漆消星、视线逃脱、被捕与送医。五个任务均校验奖励入账。跨刷新用例验证任务车、同型号私人车、检查点和竞速对手的恢复。
 - Web Audio 分析器在三个频道均测到非零输出，电台关闭后测得静音。生产包在阻断外部请求的独立浏览器环境完成画质切换、驾驶、存档及续玩。
 
-逐项数据见 [浏览器验收报告](test-results/browser-report.json)。可查看 [开局实机画面](test-results/02-play.png) 和 [全城地图](test-results/04-map.png)。
+完成安装与构建后，运行 `npm run test:browser`。验收脚本会在本地的 `test-results/` 目录生成逐项数据 `browser-report.json`、开局画面 `02-play.png` 和全城地图 `04-map.png`。可在[项目手记](https://siyan.cddr.online/posts/cyber-chengdu/)查看驾驶画面与存档设计。
